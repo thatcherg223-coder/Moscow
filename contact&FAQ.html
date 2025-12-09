@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<head>
+    <title>Moscow</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="sovietunion.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-content">
+    <div class="logo">
+      <img src="Logo.png" alt="Logo">
+    </div>
+    <button class="hamburger" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="localevents.html">Local Events</a>
+      <a href="resturaunts.html">Restaurants</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="outdooractivities.html">Outdoor Activities</a>
+      <a href="familyfriendlyactivities.html">Family Friendly Activities</a>
+      <a href="culturalhighlights.html">Cultural Highlights</a>
+      <a href="contact&FAQ.html">Contact & FAQ</a>
+    </nav>
+  </div>
+</header>
+<main>
+ <h1>CONTACT & FAQ</h1>
+ <h2>Common Questions</h2>
+ <p>Is moscow safe to visit? Yes, Moscow is generally safe.</p>
+ <p>Is moscow expensive? It depends but generally it is ok.</p>
+ <p>Do I have to bring Russian rubles? No, you should be generally fine to use credit cards.</p>
+ <p>How do I get around? You can use taxis or the metro.</p>
+ <p>What should I not do? You shouldn't talk about government or politics out in the open.</p>
+ <iframe width="1157" height="651" src="https://www.youtube.com/embed/NygKQw6lXy4" title="9 Things You Should Know Before Visiting Russia" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+ <h2>Contact Us</h2>
+ <form class="contact-form">
+  <div class="form-group">
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Your Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+  </div>
+
+  <fieldset class="form-group">
+    <legend>When are you planning to travel to Moscow?</legend>
+    <div class="radio-group">
+      <input type="radio" id="travel-now" name="travel-time" value="now">
+      <label for="travel-now">I am ready to travel now</label>
+    </div>
+    <div class="radio-group">
+      <input type="radio" id="travel-soon" name="travel-time" value="soon">
+      <label for="travel-soon">I plan to travel soon (within 6 months)</label>
+    </div>
+    <div class="radio-group">
+      <input type="radio" id="travel-future" name="travel-time" value="future">
+      <label for="travel-future">I am planning for the distant future</label>
+    </div>
+  </fieldset>
+
+  <fieldset class="form-group">
+    <legend>What interests you most about Moscow? (Select all that apply)</legend>
+    <div class="checkbox-group">
+      <input type="checkbox" id="interest-attractions" name="interests" value="attractions">
+      <label for="interest-attractions">Historical Attractions</label>
+    </div>
+    <div class="checkbox-group">
+      <input type="checkbox" id="interest-food" name="interests" value="food">
+      <label for="interest-food">Restaurants & Food</label>
+    </div>
+    <div class="checkbox-group">
+      <input type="checkbox" id="interest-events" name="interests" value="events">
+      <label for="interest-events">Local Events & Festivals</label>
+    </div>
+    <div class="checkbox-group">
+      <input type="checkbox" id="interest-outdoor" name="interests" value="outdoor">
+      <label for="interest-outdoor">Outdoor Activities & Parks</label>
+    </div>
+    <div class="checkbox-group">
+      <input type="checkbox" id="interest-culture" name="interests" value="culture">
+      <label for="interest-culture">Cultural Highlights (Theatre, Museums)</label>
+    </div>
+    <div class="checkbox-group">
+      <input type="checkbox" id="interest-family" name="interests" value="family">
+      <label for="interest-family">Family Friendly Activities</label>
+    </div>
+  </fieldset>
+
+  <div class="form-group">
+    <label for="message">Your Message:</label>
+    <textarea id="message" name="message" rows="5" placeholder="Tell us what you'd like to know about Moscow..."></textarea>
+  </div>
+
+  <button type="submit" class="submit-btn">Send Message</button>
+ </form>
+</main>
+   <footer class="site-footer">
+    <a href="contact&FAQ.html">Contact & FAQ</a>
+    <p class="copyright">&copy; 2025</p>
+   </footer>
+</body>
+</html>
